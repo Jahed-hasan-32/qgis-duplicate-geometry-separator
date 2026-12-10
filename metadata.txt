@@ -1,0 +1,18 @@
+[general]
+name=Duplicate Geometry Separator
+qgisMinimumVersion=3.0
+qgisMaximumVersion=3.99
+description=Separates clean unique geometries and removed duplicate geometries into two layers with an output folder picker.
+version=0.1.3
+author=MD Jahed Hasan
+email=jahed.acad@gmail.com
+about=One-click QGIS plugin that prompts for an output folder and exports clean unique geometries and removed duplicate geometries into two separate vector layers.
+category=Vector
+icon=icon.png
+homepage=https://github.com/Jahed-hasan-32/qgis-duplicate-geometry-separator
+tracker=https://github.com/Jahed-hasan-32/qgis-duplicate-geometry-separator/issues
+repository=https://github.com/Jahed-hasan-32/qgis-duplicate-geometry-separator
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+supportsQt6=True
